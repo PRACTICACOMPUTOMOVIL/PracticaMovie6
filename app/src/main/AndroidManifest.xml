@@ -15,7 +15,7 @@
             android:name=".Catalogo"
             android:exported="false" />
         <activity
-            android:name=".detalle_pelicula"
+            android:name=".DetallePelicula"
             android:exported="false" />
         <activity
             android:name=".MainActivity"
